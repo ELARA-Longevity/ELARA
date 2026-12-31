@@ -1,0 +1,183 @@
+{
+  "AnAge": {
+    "group": "geroscience",
+    "version": "Build 15",
+    "count": 4645,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "DrugAge": {
+    "group": "geroscience",
+    "version": "Build 5",
+    "count": 3416,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024 · Barardo et al. 2017",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "CellAge": {
+    "group": "geroscience",
+    "version": "Build 3",
+    "count": 949,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024 · Avelar et al. 2020",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "GenAge Human": {
+    "group": "geroscience",
+    "version": "Build 21",
+    "count": 307,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "GenAge Model Organisms": {
+    "group": "geroscience",
+    "version": "Build 21",
+    "count": 2205,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "GenDR": {
+    "group": "geroscience",
+    "version": "Build 4",
+    "count": 214,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024 · Wuttke et al. 2012",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "LongevityMap": {
+    "group": "geroscience",
+    "version": "Build 3",
+    "count": 597,
+    "terms": "HAGR credits and CC BY 3.0 terms where applicable",
+    "terms_url": "https://genomics.senescence.info/legal.html",
+    "review": "Verify historical build and field provenance. Exclude narrative and assets pending review.",
+    "redistribute": false,
+    "credit": "HAGR · de Magalhães et al. 2024 · Budovsky et al. 2013",
+    "upstream": "https://genomics.senescence.info/download.html"
+  },
+  "MedlinePlus Health Topics": {
+    "group": "clinical_reference",
+    "version": "2026-12-17",
+    "count": 1017,
+    "terms": "NLM public domain scope",
+    "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "review": "English summary fields only. Exclude linked material. IDs 156 and 3012 lack summaries.",
+    "redistribute": false,
+    "asset": "medlineplus/medlineplus-2026-12-17.zip",
+    "sha256": "3dee62e24a3230b7a8685e44b8f38cb3aa0e90861e8db840855c286a68d475cc"
+  },
+  "MedlinePlus Genetics": {
+    "group": "clinical_reference",
+    "version": "sha256:c485b6eda97b0a26",
+    "count": 2840,
+    "terms": "NLM public domain scope",
+    "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "review": "Review each summary. Exclude linked text, images and third-party works.",
+    "redistribute": false,
+    "asset": "medlineplus/medlineplus-genetics.xml",
+    "sha256": "c485b6eda97b0a263137af381a6212cb1d83485cf563ecefc78e54720a72a723"
+  },
+  "MedlinePlus Medical Tests": {
+    "group": "clinical_reference",
+    "version": "per-page hashes",
+    "count": 303,
+    "terms": "NLM public domain scope",
+    "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "review": "Validate section extraction. Exclude external material.",
+    "redistribute": false
+  },
+  "HPO": {
+    "group": "clinical_reference",
+    "version": "2026-12-09",
+    "count": 20606,
+    "terms": "HPO terms",
+    "terms_url": "https://hpo.jax.org/app/license",
+    "review": "Preserve definitions, dates and consortium credit. Check embedded terms.",
+    "redistribute": false,
+    "asset": "additional-sources/hp.obo",
+    "sha256": "af1b95a96840e915d9560005d736443c106d3fc6274f1e88b4536e8089ea53b4"
+  },
+  "Mondo": {
+    "group": "clinical_reference",
+    "version": "2026-12-01",
+    "count": 36102,
+    "terms": "CC BY 4.0",
+    "terms_url": "https://mondo.monarchinitiative.org/pages/download/",
+    "review": "Credit Mondo Disease Ontology. Review imported terms and obsolete identifiers.",
+    "redistribute": false,
+    "asset": "additional-sources/mondo.obo",
+    "sha256": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9"
+  },
+  "RxNorm atoms": {
+    "group": "clinical_reference",
+    "version": "2026-12-07",
+    "count": 248232,
+    "terms": "NLM Current Prescribable Content subset only",
+    "terms_url": "https://www.nlm.nih.gov/research/umls/rxnorm/docs/prescribe.html",
+    "review": "Verify subset and vocabulary membership. Counts are atoms, not distinct drugs.",
+    "redistribute": false,
+    "asset": "additional-sources/rxnorm-prescribe-2026-12-07.zip",
+    "sha256": "aed29ece757239fb5fab943ae4ac779576b781c13631b497ad0f370885389487"
+  },
+  "Drugs@FDA": {
+    "group": "clinical_reference",
+    "version": "sha256:17fb0d2e03a62d68",
+    "count": 29520,
+    "terms": "openFDA default CC0 with exceptions",
+    "terms_url": "https://open.fda.gov/license/",
+    "review": "Review each exception and jurisdiction. Exclude product marks.",
+    "redistribute": false,
+    "asset": "additional-sources/drugsfda.zip",
+    "sha256": "17fb0d2e03a62d688d83573e569afb69b05fab718be3cb6e84f16048e7489c46"
+  },
+  "openFDA Drug Labels": {
+    "group": "clinical_reference",
+    "version": "per-query snapshot",
+    "count": 8201,
+    "terms": "openFDA exceptions require review",
+    "terms_url": "https://open.fda.gov/license/",
+    "review": "Selected submitted labels. Exclude pending content and third-party material.",
+    "redistribute": false
+  },
+  "LOINC": {
+    "group": "clinical_reference",
+    "version": "2.83",
+    "count": 112405,
+    "terms": "Regenstrief LOINC licence",
+    "terms_url": "https://loinc.org/kb/license",
+    "review": "Check accepted Group 1 terms, notices and exceptions. Preserve status and terminology.",
+    "redistribute": false,
+    "asset": "additional-sources/Loinc_2.83.zip",
+    "sha256": "077a0718e87d8309ffe3a673f75b836a8e783dc36a646413ef97c71c12eab27e"
+  },
+  "Europe PMC": {
+    "group": "literature",
+    "version": "receipt set 1",
+    "count": 176,
+    "terms": "Article-specific",
+    "terms_url": "https://europepmc.org/downloads",
+    "review": "Check corrections, article licence, version and excluded material. No inference from free access.",
+    "redistribute": false
+  }
+}

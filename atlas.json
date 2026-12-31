@@ -1,0 +1,929 @@
+{
+  "version": "0.2.0-rc2",
+  "review": "candidate",
+  "records": [
+    {
+      "id": "23746838",
+      "domain": "geroscience",
+      "question": "What were the original hallmarks of ageing?",
+      "topic": "Hallmarks of ageing · 2013",
+      "keywords": [
+        "hallmarks",
+        "2013"
+      ],
+      "summary": "The 2013 framework includes 9 hallmarks. Stem cell exhaustion and altered intercellular communication were already on the original list.",
+      "finding": "The 2013 framework includes 9 hallmarks. Stem cell exhaustion and altered intercellular communication were already on the original list.",
+      "limit": "This is a scientific framework. The count depends on the edition and tells us nothing by itself about how well a treatment works.",
+      "locator": "López-Otín et al. (2013) · Cell · Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23746838/",
+      "doi": "10.1016/j.cell.2013.05.039",
+      "edition": 2013,
+      "members": [
+        "genomic instability",
+        "telomere attrition",
+        "epigenetic alterations",
+        "loss of proteostasis",
+        "deregulated nutrient sensing",
+        "mitochondrial dysfunction",
+        "cellular senescence",
+        "stem cell exhaustion",
+        "altered intercellular communication"
+      ]
+    },
+    {
+      "id": "36599349",
+      "domain": "geroscience",
+      "question": "Which hallmarks of ageing were added in 2023?",
+      "topic": "Hallmarks of ageing · 2023",
+      "keywords": [
+        "hallmarks",
+        "2023"
+      ],
+      "summary": "The 2023 framework includes 12 hallmarks. In 2023 the authors added disabled macroautophagy, chronic inflammation and dysbiosis.",
+      "finding": "The 2023 framework includes 12 hallmarks. In 2023 the authors added disabled macroautophagy, chronic inflammation and dysbiosis.",
+      "limit": "This is a scientific framework. The count depends on the edition and tells us nothing by itself about how well a treatment works.",
+      "locator": "López-Otín et al. (2023) · Cell · Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36599349/",
+      "doi": "10.1016/j.cell.2022.11.001",
+      "edition": 2023,
+      "members": [
+        "genomic instability",
+        "telomere attrition",
+        "epigenetic alterations",
+        "loss of proteostasis",
+        "deregulated nutrient sensing",
+        "mitochondrial dysfunction",
+        "cellular senescence",
+        "stem cell exhaustion",
+        "altered intercellular communication",
+        "disabled macroautophagy",
+        "chronic inflammation",
+        "dysbiosis"
+      ]
+    },
+    {
+      "id": "40250404",
+      "domain": "geroscience",
+      "question": "How many hallmarks of ageing are there?",
+      "topic": "Hallmarks of ageing · 2025",
+      "keywords": [
+        "hallmarks",
+        "2025"
+      ],
+      "summary": "The 2025 framework includes 14 hallmarks. Figure 1 adds extracellular matrix changes and psychosocial isolation to the 2023 framework.",
+      "finding": "The 2025 framework includes 14 hallmarks. Figure 1 adds extracellular matrix changes and psychosocial isolation to the 2023 framework.",
+      "limit": "This is a scientific framework. The count depends on the edition and tells us nothing by itself about how well a treatment works.",
+      "locator": "Kroemer et al. (2025) · Cell · Figure 1 and caption",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40250404/",
+      "doi": "10.1016/j.cell.2025.03.011",
+      "edition": 2025,
+      "members": [
+        "genomic instability",
+        "telomere attrition",
+        "epigenetic alterations",
+        "loss of proteostasis",
+        "deregulated nutrient sensing",
+        "mitochondrial dysfunction",
+        "cellular senescence",
+        "stem cell exhaustion",
+        "altered intercellular communication",
+        "disabled macroautophagy",
+        "chronic inflammation",
+        "dysbiosis",
+        "extracellular matrix changes",
+        "psychosocial isolation"
+      ]
+    },
+    {
+      "id": "37118425",
+      "domain": "geroscience",
+      "question": "Can a test tell me if I’m ageing more slowly?",
+      "topic": "CALERIE and methylation measures",
+      "keywords": [
+        "clock",
+        "clocks",
+        "biological",
+        "calerie",
+        "calories",
+        "calorie",
+        "methylation",
+        "epigenetic"
+      ],
+      "summary": "Different ageing tests can tell different stories about the same study. In a calorie restriction study, one measure of the pace of ageing changed, while two other measures showed no clear effect. A change on a test doesn’t tell us how many years someone will live.",
+      "finding": "The calorie restriction group showed slower change on the DunedinPACE measure. The analysis found no significant intervention effect on PhenoAge or GrimAge.",
+      "limit": "These measures capture different aspects of methylation. The analysis cannot establish that participants lived longer.",
+      "locator": "Abstract, results on methylation measures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37118425/",
+      "doi": "10.1038/s43587-022-00357-y",
+      "correction": "https://doi.org/10.1038/s43587-023-00432-y",
+      "notice": "The author correction concerns an affiliation. The endpoint here is a methylation measure."
+    },
+    {
+      "id": "39900648",
+      "domain": "geroscience",
+      "question": "Does omega-3 actually slow ageing?",
+      "topic": "DO-HEALTH and omega-3",
+      "keywords": [
+        "omega",
+        "omega-3",
+        "supplements",
+        "vitamin",
+        "do-health"
+      ],
+      "summary": "Researchers saw small changes on some DNA-based ageing tests after three years. That leaves an important question open. Did people actually live longer? This analysis couldn’t tell us.",
+      "finding": "A post hoc analysis of 777 participants over three years reported omega-3 effects on PhenoAge, GrimAge2 and DunedinPACE.",
+      "limit": "The endpoints were molecular measures. This result does not establish a gain in lifespan or support an individual dose recommendation.",
+      "locator": "Abstract, study design and results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39900648/",
+      "doi": "10.1038/s43587-024-00793-y"
+    },
+    {
+      "id": "35247352",
+      "domain": "human",
+      "question": "Do I really need 10,000 steps a day?",
+      "topic": "Daily steps and mortality",
+      "keywords": [
+        "steps",
+        "walk",
+        "walking",
+        "pedometer",
+        "stride"
+      ],
+      "summary": "Ten thousand is a handy round number. In this study, the link between more walking and a lower risk of dying started to flatten at different step counts depending on age. People under 60 reached that point around 8,000 to 10,000 steps a day. For people 60 or older it was closer to 6,000 to 8,000. Neither range is a pass or fail line.",
+      "finding": "In 15 cohorts with 47,471 adults, higher step counts were associated with lower all-cause mortality. The curve levelled off around 6,000–8,000 steps per day at age 60 or older and 8,000–10,000 below age 60.",
+      "limit": "Observational data cannot establish a personal step target or prove a benefit from adding a specific number of steps.",
+      "locator": "Paluch et al. (2022) · Abstract, Findings and Interpretation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+      "doi": "10.1016/S2468-2667(21)00302-9"
+    },
+    {
+      "id": "26039963",
+      "domain": "human",
+      "question": "How much sleep is enough?",
+      "topic": "Sleep duration in adults",
+      "keywords": [
+        "sleep",
+        "sleeping",
+        "hours",
+        "bedtime",
+        "tired",
+        "insomnia"
+      ],
+      "summary": "For healthy adults aged 18 to 60, the consensus recommends at least seven hours of sleep a night on a regular basis. Hours alone cannot explain why someone wakes up tired.",
+      "finding": "The AASM and Sleep Research Society consensus recommends regularly getting at least seven hours of sleep a night for healthy adults aged 18–60.",
+      "limit": "A consensus recommendation cannot determine an individual’s sleep need or explain persistent tiredness.",
+      "locator": "Watson et al. (2015) · Consensus statement and methodology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26039963/",
+      "doi": "10.5665/sleep.4716"
+    },
+    {
+      "id": "41586347",
+      "domain": "human",
+      "question": "Does time-restricted eating help people live longer?",
+      "topic": "Eating windows and metabolic markers",
+      "keywords": [
+        "tre",
+        "fasting",
+        "time-restricted",
+        "window",
+        "eating",
+        "timing"
+      ],
+      "summary": "The trials did not establish that time-restricted eating extends human lifespan or healthspan. Some measures, including fasting blood sugar, improved on average compared with usual diets.",
+      "finding": "Across 41 randomised trials with 2,287 participants, time-restricted eating improved several measures including body weight and fasting glucose compared with usual diets. Findings varied by timing and were inconsistent for window duration.",
+      "limit": "These are metabolic outcomes. The review does not establish fewer new cases of chronic disease, longer life or more years in good health.",
+      "locator": "Chen et al. (2026) · Network meta-analysis · Abstract, Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41586347/",
+      "doi": "10.1136/bmjmed-2024-001071"
+    },
+    {
+      "id": "35443107",
+      "domain": "human",
+      "question": "Does an eating window add anything to cutting calories?",
+      "topic": "Meal timing with calorie restriction",
+      "keywords": [
+        "tre",
+        "restriction",
+        "calorie",
+        "calories",
+        "weight",
+        "window"
+      ],
+      "summary": "Both groups cut calories. The group with an eating window lost a little more weight on average, but the uncertainty was wide enough to include no extra benefit.",
+      "finding": "Of 139 adults with obesity randomised, 118 completed follow-up. At 12 months the between-group weight change difference was −1.8 kg (95% CI −4.0 to 0.4, P = 0.11) for adding a time window to calorie restriction.",
+      "limit": "The difference was not statistically significant. The trial did not establish equivalence or address lifespan.",
+      "locator": "Liu et al. (2022) · Randomised trial · Abstract, Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35443107/",
+      "doi": "10.1056/NEJMoa2114833"
+    },
+    {
+      "id": "38639542",
+      "domain": "human",
+      "question": "What if both groups eat the same calories?",
+      "topic": "Eating windows with matched calories",
+      "keywords": [
+        "isocaloric",
+        "matched",
+        "timing",
+        "calories",
+        "equal"
+      ],
+      "summary": "With calories matched, this small study found no clear difference in weight change over twelve weeks.",
+      "finding": "In 41 adults with obesity, the 12-week weight change difference between the time-restricted and usual eating groups with matched calories was 0.3 kg (95% CI −1.2 to 1.9).",
+      "limit": "A small, short study cannot rule out other effects or establish benefits for long-term health.",
+      "locator": "Maruthur et al. (2024) · Randomised feeding trial · Abstract, Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38639542/",
+      "doi": "10.7326/M23-3132"
+    },
+    {
+      "id": "39348690",
+      "domain": "human",
+      "question": "Did a shorter eating window improve blood sugar?",
+      "topic": "Eating windows and blood sugar",
+      "keywords": [
+        "tre",
+        "hba1c",
+        "blood",
+        "sugar",
+        "metabolic",
+        "syndrome",
+        "timet",
+        "glucose"
+      ],
+      "summary": "In this trial of adults with metabolic syndrome, a shorter eating window produced a small change in a blood sugar marker. The study cannot tell us whether fewer people went on to develop diabetes.",
+      "finding": "In adults with metabolic syndrome, adding an 8–10 hour eating window to nutritional counselling produced a between-group HbA1c difference of −0.10 percentage points (95% CI −0.19 to −0.003) after three months. 108 participants completed the intervention.",
+      "limit": "This small shift in a biomarker does not establish prevention of diabetes or longer healthspan.",
+      "locator": "TIMET (2024) · Randomised trial · Abstract, Intervention and Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39348690/",
+      "doi": "10.7326/M24-0859"
+    },
+    {
+      "id": "29897866",
+      "domain": "human",
+      "question": "What did the Mediterranean diet trial actually measure?",
+      "topic": "Mediterranean eating and heart health",
+      "keywords": [
+        "mediterranean",
+        "olive",
+        "diet",
+        "nuts",
+        "predimed",
+        "heart"
+      ],
+      "summary": "It counted heart attacks, strokes and deaths from cardiovascular causes together. Both Mediterranean diet groups had fewer of these events than the comparison group. The corrected analysis matters because some participants weren’t assigned as planned.",
+      "finding": "Among 7,447 adults at high cardiovascular risk in Spain, the adjusted hazard ratio for the combined outcome of heart attack, stroke or cardiovascular death was 0.69 (95% CI 0.53–0.91) for the olive oil group and 0.72 (0.54–0.95) for the nuts group versus advice to reduce fat.",
+      "limit": "The corrected report describes departures from random assignment. This is a composite cardiovascular endpoint in a particular population, not a lifespan estimate.",
+      "locator": "PREDIMED (2018) · Corrected and republished trial · Abstract, Methods and Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29897866/",
+      "doi": "10.1056/NEJMoa1800389",
+      "correction": "https://pubmed.ncbi.nlm.nih.gov/29897867/",
+      "observations": {
+        "olive_oil": 96,
+        "nuts": 83,
+        "control": 109,
+        "reported_total": 288
+      },
+      "notice": "Use the 2018 reanalysis. The 2013 article (PMID 23432189) was withdrawn. The linked notice explains the replacement."
+    },
+    {
+      "id": "30646252",
+      "domain": "human",
+      "question": "What does fitness tell me about longevity?",
+      "topic": "Fitness and mortality",
+      "keywords": [
+        "fitness",
+        "exercise",
+        "cardio",
+        "treadmill"
+      ],
+      "summary": "People who performed better on a treadmill test tended to live longer during follow-up. They had been referred for testing, which matters when comparing them with the wider population. The study can’t tell you how many extra years a workout would give you.",
+      "finding": "In a retrospective cohort referred for treadmill testing, the lowest fitness group had an adjusted all-cause mortality hazard ratio of 5.04 (95% CI 4.10–6.20) relative to the elite group.",
+      "limit": "Participants were grouped by measured performance. The comparison cannot estimate the effect of assigning someone an exercise programme.",
+      "locator": "Abstract, Design and Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30646252/",
+      "doi": "10.1001/jamanetworkopen.2018.3605"
+    },
+    {
+      "id": "32611588",
+      "domain": "human",
+      "question": "Why do people talk about both cardio and strength?",
+      "topic": "Aerobic and strength activity",
+      "keywords": [
+        "strength",
+        "weights",
+        "cardio",
+        "aerobic",
+        "resistance",
+        "training",
+        "exercise",
+        "muscle"
+      ],
+      "summary": "People who reported meeting both aerobic and strength guidelines had the lowest observed mortality of the groups studied. We can’t turn that into a promise for one person.",
+      "finding": "Among 479,856 US adults, meeting both aerobic and strengthening guidelines was associated with an all-cause mortality hazard ratio of 0.60 (95% CI 0.57–0.62) compared with meeting neither.",
+      "limit": "Self-reported activity and observational follow-up cannot establish causality or rank exercise above every other intervention.",
+      "locator": "Zhao et al. (2020) · US prospective cohort · Abstract, Participants and Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32611588/",
+      "doi": "10.1136/bmj.m2031"
+    },
+    {
+      "id": "37738616",
+      "domain": "human",
+      "question": "Does a regular bedtime matter as much as sleep duration?",
+      "topic": "Sleep regularity and mortality",
+      "keywords": [
+        "regularity",
+        "regular",
+        "bedtime",
+        "schedule",
+        "consistency",
+        "irregular"
+      ],
+      "summary": "Two people can average the same hours and have wildly different schedules. The researchers found a link between more regular sleep and lower mortality. They didn’t assign people a bedtime to see what would happen.",
+      "finding": "Sleep regularity was estimated from accelerometers in 60,977 UK Biobank participants. More regular sleep was associated with lower all-cause mortality compared with the least regular fifth.",
+      "limit": "This observational association cannot show how changing bedtime affects an individual’s lifespan or establish an ideal bedtime.",
+      "locator": "Windred et al. (2024) · Prospective cohort · Abstract, Methods and Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37738616/",
+      "doi": "10.1093/sleep/zsad253"
+    },
+    {
+      "id": "20668659",
+      "domain": "psychology",
+      "question": "Do friendships matter for longevity?",
+      "topic": "Social relationships and survival",
+      "keywords": [
+        "lonely",
+        "friendship",
+        "friendships",
+        "friends",
+        "social",
+        "loneliness",
+        "relationships"
+      ],
+      "summary": "People with stronger social ties tended to have better chances of survival across the studies. The researchers looked at many kinds of connection. Their findings can’t tell us how many friends someone needs or how many years a friendship adds.",
+      "finding": "Across 148 studies including 308,849 participants, stronger social relationships were associated with higher odds of survival. The pooled odds ratio was 1.50 (95% CI 1.42–1.59).",
+      "limit": "Odds and years lived are different measures. This estimate cannot tell someone how many years a change in social activity would add.",
+      "locator": "Abstract, Methods and Findings",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20668659/",
+      "doi": "10.1371/journal.pmed.1000316"
+    },
+    {
+      "id": "37337095",
+      "domain": "psychology",
+      "question": "Is living alone the same as feeling lonely?",
+      "topic": "Loneliness and social isolation",
+      "keywords": [
+        "lonely",
+        "isolation",
+        "alone",
+        "loneliness",
+        "isolated"
+      ],
+      "summary": "You can enjoy solitude or feel lonely in a crowded room. The researchers examined social isolation and loneliness separately. Both were associated with higher mortality, but a living arrangement alone can’t tell us how connected you feel.",
+      "finding": "In a review covering 90 prospective cohorts, pooled effect estimates for all-cause mortality in general populations were 1.32 (95% CI 1.26–1.39) for social isolation and 1.14 (1.08–1.20) for loneliness.",
+      "limit": "These associations do not measure the benefit of any particular social intervention or predict an individual’s future.",
+      "locator": "Wang et al. (2023) · Meta-analysis · Abstract, general population results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37337095/",
+      "doi": "10.1038/s41562-023-01617-6"
+    },
+    {
+      "id": "32107202",
+      "domain": "n-of-1",
+      "question": "How can I tell if a new habit works for me?",
+      "topic": "Designing an N-of-1 study",
+      "keywords": [
+        "habit",
+        "routine",
+        "experiment",
+        "protocol",
+        "design",
+        "crossover",
+        "washout",
+        "single",
+        "n-of-1",
+        "n of one",
+        "randomisation",
+        "randomization",
+        "spent"
+      ],
+      "summary": "Pick one change and one thing you can measure. For example, if you’re already comparing two wind-down routines, decide in advance when you’ll use each one and how you’ll record the time it takes to fall asleep. If the effect lasts into the next period, it gets harder to tell which routine helped.",
+      "finding": "Plan the comparison, primary outcome, measurement schedule, sequence of periods and analysis in advance. Document how long effects may persist between periods.",
+      "limit": "Reconsider a crossover if effects persist too long to separate the periods. A short crossover cannot measure a change in lifespan.",
+      "locator": "SPENT 2019, checklist and elaboration on methods",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32107202/",
+      "doi": "10.1136/bmj.m122"
+    },
+    {
+      "id": "25976162",
+      "domain": "n-of-1",
+      "question": "What should I write down each day?",
+      "topic": "Reporting an N-of-1 study",
+      "keywords": [
+        "record",
+        "log",
+        "missing",
+        "track",
+        "diary",
+        "reporting",
+        "adherence",
+        "n-of-1",
+        "cent",
+        "harms",
+        "replication"
+      ],
+      "summary": "Keep the plan and the actual log side by side. Record what you did, when, what happened and any downsides. Mark missing days as missing. That way, a night you forgot to log won’t look like a night you fell asleep instantly.",
+      "finding": "Report the actual sequence, outcomes by period, departures from the plan, missing observations and harms. Keep individual results accessible when describing a series.",
+      "limit": "Complete reporting helps readers assess the evidence. A checklist alone cannot resolve bias.",
+      "locator": "CENT 2015 explanation and elaboration, results and harms",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25976162/",
+      "doi": "10.1136/bmj.h1793"
+    },
+    {
+      "id": "38283071",
+      "domain": "n-of-1",
+      "question": "Can I compare my results with someone else’s?",
+      "topic": "Combining N-of-1 studies",
+      "keywords": [
+        "combine",
+        "comparison",
+        "compare",
+        "results",
+        "pooling",
+        "multilevel",
+        "bayesian",
+        "carryover",
+        "autocorrelation",
+        "n-of-1",
+        "compilation",
+        "scoring",
+        "score",
+        "aggregate",
+        "pool"
+      ],
+      "summary": "First check that you measured the same thing, in the same units, over comparable periods. Keep each person’s result visible. If one person fell asleep ten minutes sooner and another ten minutes later, an average of zero would hide both experiences. Those numbers are just an example.",
+      "finding": "Model time trends, dependence between nearby measurements and residual effects from earlier periods. A multilevel model can estimate common effects alongside individual differences in a compatible series.",
+      "limit": "Repeated nights from one person cannot be counted as independent participants. Check outcome definitions, units, timing and comparators before combining studies.",
+      "locator": "Sections 2 and 4, single trials and multiple individuals",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38283071/",
+      "doi": "10.1162/99608f92.3f1772ce"
+    },
+    {
+      "id": "19587680",
+      "domain": "geroscience",
+      "topic": "Rapamycin and mouse lifespan",
+      "question": "Did rapamycin help mice live longer?",
+      "keywords": [
+        "rapamycin",
+        "mtor",
+        "mice",
+        "mouse",
+        "sirolimus"
+      ],
+      "summary": "Mice in this study lived longer with rapamycin. The study cannot tell us whether it extends human life.",
+      "finding": "Harrison and colleagues started rapamycin at 600 days of age in genetically heterogeneous mice. Age at 90% mortality increased by 14% in females and 9% in males.",
+      "limit": "These are sex-specific changes at one survival endpoint. They cannot establish a human benefit or a safe dose.",
+      "locator": "Harrison et al. (2009) · Nature · Abstract and Table 1, pooled sites by sex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19587680/",
+      "doi": "10.1038/nature08221",
+      "observations": [
+        [
+          "female",
+          1094,
+          1245,
+          14
+        ],
+        [
+          "male",
+          1078,
+          1179,
+          9
+        ]
+      ]
+    },
+    {
+      "id": "11253156",
+      "domain": "clinical",
+      "topic": "The frailty phenotype",
+      "question": "How did researchers define frailty?",
+      "keywords": [
+        "frailty",
+        "fried",
+        "grip strength",
+        "exhaustion",
+        "walking speed"
+      ],
+      "summary": "The researchers looked for a pattern across several signs, so walking slowly on its own would not meet their definition.",
+      "finding": "Fried and colleagues used at least three of five criteria. They assessed unintentional weight loss, exhaustion, grip weakness, slow walking and low physical activity.",
+      "limit": "The study used defined measurements. This description cannot diagnose an individual or capture every definition of frailty.",
+      "locator": "Fried et al. (2001) · Abstract, Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11253156/",
+      "doi": "10.1093/gerona/56.3.m146"
+    },
+    {
+      "id": "a1c",
+      "domain": "clinical",
+      "topic": "HbA1c and blood glucose",
+      "question": "What does HbA1c measure?",
+      "keywords": [
+        "a1c",
+        "hba1c",
+        "haemoglobin",
+        "hemoglobin",
+        "glucose",
+        "blood sugar"
+      ],
+      "summary": "HbA1c reflects average blood sugar over roughly two to three months. Two people with similar averages could still have quite different days.",
+      "finding": "The test reflects average blood glucose over roughly the preceding two to three months through glucose attached to haemoglobin.",
+      "limit": "The average alone cannot tell you the size or timing of glucose swings.",
+      "locator": "MedlinePlus · Hemoglobin A1C Test · What is a hemoglobin A1C test?",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+    },
+    {
+      "id": "crp",
+      "domain": "clinical",
+      "topic": "C-reactive protein",
+      "question": "Can a CRP test tell me what is causing inflammation?",
+      "keywords": [
+        "crp",
+        "c reactive protein",
+        "inflammation"
+      ],
+      "summary": "CRP can flag inflammation. A result on its own cannot tell you where to look for the cause.",
+      "finding": "The result is interpreted alongside symptoms, history and other investigations because more than one process can raise CRP.",
+      "limit": "This reference provides no personal diagnosis or treatment threshold.",
+      "locator": "MedlinePlus · C-Reactive Protein Test · What do the results mean?",
+      "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    },
+    {
+      "id": "blood-pressure",
+      "domain": "clinical",
+      "topic": "Confirming hypertension",
+      "question": "Is one office blood pressure reading enough?",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "ambulatory",
+        "uspstf"
+      ],
+      "summary": "For adults being screened, the US task force recommends a check outside the clinic before treatment begins.",
+      "finding": "The 2021 USPSTF recommendation covers adults aged 18 and older without known hypertension. It describes ambulatory monitoring and home measurements to confirm diagnosis after screening.",
+      "limit": "This is US screening guidance. It does not address emergencies or guide someone already receiving treatment.",
+      "locator": "USPSTF (2021) · Hypertension in Adults · Clinician Summary",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening"
+    },
+    {
+      "id": "38973756",
+      "domain": "psychology",
+      "topic": "Anxiety in later life",
+      "question": "How durable are the benefits of CBT for anxiety in older adults?",
+      "keywords": [
+        "anxiety",
+        "cbt",
+        "cognitive behavioural therapy",
+        "cognitive behavioral therapy",
+        "worry"
+      ],
+      "summary": "CBT may reduce anxiety symptoms in older adults soon after treatment. The evidence for a lasting benefit is less clear.",
+      "finding": "In older adults, the Cochrane review found that cognitive behavioural therapy may reduce anxiety symptoms compared with minimal management immediately after treatment. At six months the groups may differ little.",
+      "limit": "Reduced symptoms and full recovery are distinct outcomes. Evidence about sustained benefit remains limited.",
+      "locator": "Hendriks et al. (2024) · Cochrane CD007674 · Main results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38973756/",
+      "doi": "10.1002/14651858.CD007674.pub3"
+    },
+    {
+      "id": "desci",
+      "domain": "web3",
+      "topic": "Decentralised science",
+      "question": "What could DeSci change about funding research?",
+      "keywords": [
+        "desci",
+        "decentralized science",
+        "decentralised science",
+        "web3",
+        "funding"
+      ],
+      "summary": "One proposal is to let a community fund a project directly and make contributions easier to trace.",
+      "finding": "The ethereum.org overview describes distributed infrastructure for research funding, collaboration, access and contributor recognition.",
+      "limit": "This is an ecosystem proposal. A funding vote cannot establish scientific validity or guarantee fair access.",
+      "locator": "ethereum.org · Decentralized science · Introduction",
+      "url": "https://ethereum.org/en/desci/"
+    },
+    {
+      "id": "oracle",
+      "domain": "web3",
+      "topic": "Blockchains and external data",
+      "question": "Can a smart contract check a lab result by itself?",
+      "keywords": [
+        "oracle",
+        "oracles",
+        "smart contract",
+        "smart contracts",
+        "blockchain",
+        "ethereum",
+        "offchain"
+      ],
+      "summary": "A contract needs a way to get outside information. Someone still has to check how the measurement was made.",
+      "finding": "An input oracle can make external data available to an Ethereum contract. This introduces the data source and relay into the trust model.",
+      "limit": "A transaction can record what was submitted without settling whether the source observation was accurate.",
+      "locator": "ethereum.org · Oracles · Input oracles",
+      "url": "https://ethereum.org/developers/docs/oracles/"
+    },
+    {
+      "id": "did",
+      "domain": "web3",
+      "topic": "Decentralised identifiers",
+      "question": "Does a DID prove who a person is?",
+      "keywords": [
+        "did",
+        "dids",
+        "identifier",
+        "identity"
+      ],
+      "summary": "An identifier can refer to a person, an organisation or even a thing. Control of it answers only part of an identity question.",
+      "finding": "DID Core describes subjects, controllers and documents that can specify verification methods. The subject and the controller may differ.",
+      "limit": "Proving control by itself cannot establish a medical qualification, consent or permission to read a record.",
+      "locator": "W3C · DID Core v1.0 · Abstract and terminology",
+      "url": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "fair",
+      "domain": "methods",
+      "topic": "FAIR research data",
+      "question": "Does FAIR mean anyone can read my data?",
+      "keywords": [
+        "fair",
+        "metadata",
+        "data access",
+        "open data",
+        "interoperability"
+      ],
+      "summary": "Access can require authorisation. Researchers can describe a dataset publicly while keeping its records restricted.",
+      "finding": "The FAIR accessibility principles allow authentication and authorisation and call for metadata to remain accessible when data are unavailable.",
+      "limit": "A catalogue entry gives no permission to download, reuse or publish participant data.",
+      "locator": "GO FAIR · FAIR Principles · A1.2 and A2",
+      "url": "https://www.go-fair.org/fair-principles/"
+    },
+    {
+      "id": "38626948",
+      "domain": "methods",
+      "topic": "Reporting clinical AI models",
+      "question": "Does following TRIPOD+AI prove a risk model works?",
+      "keywords": [
+        "tripod",
+        "prediction model",
+        "machine learning",
+        "clinical ai",
+        "risk model"
+      ],
+      "summary": "A clear report helps you judge the evidence for a prediction model. It does not guarantee useful predictions for your population.",
+      "finding": "TRIPOD+AI addresses reporting of studies that develop or evaluate clinical prediction models using regression or machine learning.",
+      "limit": "Reporting guidance cannot substitute for performance evaluation. Check the linked correction before relying on item wording.",
+      "locator": "Collins et al. (2024) · BMJ · Abstract, scope",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38626948/",
+      "doi": "10.1136/bmj-2023-078378",
+      "correction": "https://pubmed.ncbi.nlm.nih.gov/38636956/"
+    },
+    {
+      "id": "qubit",
+      "domain": "quantum",
+      "topic": "Qubits and superposition",
+      "question": "What does superposition mean for a qubit?",
+      "keywords": [
+        "quantum",
+        "qubit",
+        "qubits",
+        "superposition",
+        "amplitude"
+      ],
+      "summary": "A qubit can be in a combination of two basis states. A measurement in that basis gives a single outcome.",
+      "finding": "A pure qubit state can be expressed as a normalised linear combination of two computational basis vectors. The squared magnitudes of their amplitudes give the outcome probabilities in that basis.",
+      "limit": "One measurement does not reveal the complete state. Superposition alone does not demonstrate a computational advantage.",
+      "locator": "IBM Quantum Learning · Basics of quantum information · Single systems, quantum information",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information"
+    },
+    {
+      "id": "32284982",
+      "domain": "quantum",
+      "topic": "Quantum biology and photosynthesis",
+      "question": "Does observing coherence prove a biological benefit?",
+      "keywords": [
+        "quantum biology",
+        "photosynthesis",
+        "coherence",
+        "exciton",
+        "quantum"
+      ],
+      "summary": "An oscillating signal is an interesting clue. The key question is whether the proposed process lasts long enough to do the job.",
+      "finding": "This review argues that interexciton coherence in the photosynthetic systems studied decays too fast to direct energy transfer. It attributes longer signals to vibrations.",
+      "limit": "The argument concerns specific photosynthetic complexes. It supplies no evidence of a human longevity effect.",
+      "locator": "Quantum biology revisited (2020) · Abstract, interpretation of spectroscopic signals",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32284982/",
+      "doi": "10.1126/sciadv.aaz4888"
+    },
+    {
+      "id": "simulation",
+      "domain": "quantum",
+      "topic": "Quantum simulation and drug discovery",
+      "question": "Could quantum computing help discover medicines?",
+      "keywords": [
+        "quantum computing",
+        "quantum simulation",
+        "molecules",
+        "quantum chemistry",
+        "drug discovery"
+      ],
+      "summary": "Modelling a molecule could help scientists pick a promising question to test in the lab.",
+      "finding": "NIST describes molecular simulation for drug design as a potential application of quantum computing.",
+      "limit": "An application scenario cannot establish a practical advantage, clinical efficacy or safety.",
+      "locator": "NIST · Quantum Computing Explained · Opening examples",
+      "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained"
+    },
+    {
+      "id": "40720610",
+      "domain": "human",
+      "topic": "Cognition in US POINTER",
+      "question": "Did structured support change cognitive test scores?",
+      "keywords": [
+        "us pointer",
+        "pointer trial",
+        "cognition",
+        "cognitive decline",
+        "cognitive test scores"
+      ],
+      "summary": "Older adults at risk of cognitive decline improved on cognitive tests in both groups. Scores rose slightly faster with structured support.",
+      "finding": "The randomised trial enrolled 2,111 people. Over two years, the reported between-group difference in annual change in the global cognitive composite was 0.029 standard deviations (95% CI 0.008–0.050), favouring the structured programme over the self-guided one.",
+      "limit": "The endpoint was test performance. How this difference affects everyday functioning or dementia incidence remains uncertain.",
+      "locator": "US POINTER (2025) · JAMA · Abstract, Results and Conclusions",
+      "doi": "10.1001/jama.2025.12923",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40720610/"
+    },
+    {
+      "id": "23139642",
+      "domain": "human",
+      "topic": "Leisure activity and estimated life expectancy",
+      "question": "Can a walking study tell me how many extra years I will live?",
+      "keywords": [
+        "leisure time",
+        "leisure activity",
+        "brisk walking",
+        "life expectancy"
+      ],
+      "summary": "People who reported even a little leisure activity had a higher estimated life expectancy than those reporting none. The estimate describes groups.",
+      "finding": "Moore and colleagues pooled six cohorts with 654,827 participants. For adults aged 40 and over, the estimated life expectancy difference for 0.1–3.74 versus 0 MET-hours per week was 1.8 years (95% CI 1.6–2.0).",
+      "limit": "These are adjusted survival estimates from observational data. Differences between groups can remain after adjustment.",
+      "locator": "Moore et al. (2012) · PLOS Medicine · Abstract, Methods and Findings",
+      "doi": "10.1371/journal.pmed.1001335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23139642/"
+    },
+    {
+      "id": "31451635",
+      "domain": "psychology",
+      "topic": "Optimism and survival to older age",
+      "question": "Do optimistic people live longer?",
+      "keywords": [
+        "optimism",
+        "optimistic",
+        "pessimism"
+      ],
+      "summary": "People who scored higher on optimism tended to live longer in two cohorts. That leaves open whether changing someone’s outlook would extend life.",
+      "finding": "Lee and colleagues defined exceptional longevity as reaching at least age 85. In women, the model estimated 14.9% longer lifespan in the highest versus lowest optimism quartile (95% CI 11.9–18.0%) after adjustment for demographics and health conditions.",
+      "limit": "This is an observational comparison. It cannot assign responsibility for an individual health outcome or quantify an intervention effect.",
+      "locator": "Lee et al. (2019) · PNAS · Abstract, models and sex-specific results",
+      "doi": "10.1073/pnas.1900712116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31451635/"
+    },
+    {
+      "id": "31649194",
+      "domain": "methods",
+      "topic": "Proxy outcomes in health AI",
+      "question": "Can an accurate prediction still lead to unfair care?",
+      "keywords": [
+        "algorithmic bias",
+        "racial bias",
+        "health ai",
+        "proxy outcome",
+        "unfair care"
+      ],
+      "summary": "A model can predict spending well and still miss who needs help. In one system, patients with the same score differed in how sick they were.",
+      "finding": "Obermeyer and colleagues found that Black patients had greater illness burden than White patients at the same risk score. The algorithm used healthcare costs as a proxy for need, and spending differed at comparable levels of illness.",
+      "limit": "This study concerns a specific allocation system. Audit the outcome definition, access patterns and subgroup errors in each new setting.",
+      "locator": "Obermeyer et al. (2019) · Science · Abstract, target and disparity",
+      "doi": "10.1126/science.aax2342",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31649194/"
+    },
+    {
+      "id": "lpa",
+      "domain": "clinical",
+      "topic": "Lipoprotein(a) and cholesterol testing",
+      "question": "Why measure Lp(a) if I already have an LDL result?",
+      "keywords": [
+        "lpa",
+        "lp a",
+        "lipoprotein a",
+        "lipoprotein"
+      ],
+      "summary": "An LDL cholesterol result alone does not tell you how much lipoprotein(a) is present. A separate measurement can add information about cardiovascular risk.",
+      "finding": "MedlinePlus explains that LDL cholesterol can look reassuring even when lipoprotein(a) contributes to elevated cardiovascular risk.",
+      "limit": "This educational reference does not estimate personal risk, determine a testing schedule or select treatment.",
+      "locator": "MedlinePlus · US National Library of Medicine · Lipoprotein (a) Blood Test, opening section and uses",
+      "url": "https://medlineplus.gov/lab-tests/lipoprotein-a-blood-test/"
+    },
+    {
+      "id": "vc",
+      "domain": "web3",
+      "topic": "Sharing the minimum necessary data",
+      "question": "Does proving eligibility require handing over my health history?",
+      "keywords": [
+        "verifiable credentials",
+        "verifiable credential",
+        "data minimisation",
+        "data minimization",
+        "selective disclosure"
+      ],
+      "summary": "Ask what the verifier actually needs. For example, a study might need confirmation of an age threshold without needing a birth date.",
+      "finding": "W3C guidance asks issuers to minimise the information a credential contains and verifiers to minimise what they ask for. Those decisions happen at different stages.",
+      "limit": "This is design guidance. A credential can still expose identifying details, and eligibility alone gives no permission to read health records.",
+      "locator": "W3C · Verifiable Credentials Data Model v2.0 · §8.9, non-normative privacy guidance",
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/#the-principle-of-data-minimization"
+    },
+    {
+      "id": "drugage-rapamycin",
+      "domain": "geroscience",
+      "topic": "Rapamycin · DrugAge Build 5",
+      "question": "What did DrugAge record for rapamycin?",
+      "keywords": [
+        "drugage rapamycin"
+      ],
+      "summary": "The mouse records include a zero average lifespan change. The worm and fly ranges in this selection start above zero.",
+      "finding": "The frozen selection contains 37 indexed animal records.",
+      "limit": "Records may come from the same study. The range does not show how common each result was, establish a pooled effect or demonstrate a human lifespan benefit.",
+      "locator": "DrugAge · Build 5 · Rapamycin · average lifespan change (%) by species · Barardo et al. (2017) · linked catalogue may be newer",
+      "url": "https://genomics.senescence.info/drugs/drug_details.php?compound_name=Rapamycin",
+      "groups": {
+        "Caenorhabditis elegans": [
+          8,
+          "14.14",
+          "26"
+        ],
+        "Drosophila melanogaster": [
+          5,
+          "4.29",
+          "38.4"
+        ],
+        "Mus musculus": [
+          24,
+          "0",
+          "26"
+        ]
+      },
+      "corpus_sha256": "181869ba21dec4c0473d6f723004b85ab5c0fea3355653ed39a7d0f3d79eb030"
+    },
+    {
+      "id": "drugage-metformin",
+      "domain": "geroscience",
+      "topic": "Metformin · DrugAge Build 5",
+      "question": "What did DrugAge record for metformin?",
+      "keywords": [
+        "drugage metformin",
+        "metformin"
+      ],
+      "summary": "The indexed animal results include both increases and decreases. Two species have just one record each.",
+      "finding": "The frozen selection contains 54 indexed animal records.",
+      "limit": "Records may come from the same study. The range does not show how common each result was, establish a pooled effect or demonstrate a human lifespan benefit.",
+      "locator": "DrugAge · Build 5 · Metformin · average lifespan change (%) by species · Barardo et al. (2017) · linked catalogue may be newer",
+      "url": "https://genomics.senescence.info/drugs/drug_details.php?compound_name=Metformin",
+      "groups": {
+        "Acheta domesticus": [
+          2,
+          "39",
+          "79"
+        ],
+        "Caenorhabditis elegans": [
+          20,
+          "-4.7",
+          "57.3"
+        ],
+        "Drosophila melanogaster": [
+          21,
+          "-66",
+          "17.24"
+        ],
+        "Mus musculus": [
+          9,
+          "-14",
+          "38"
+        ],
+        "Nothobranchius guentheri": [
+          1,
+          "34.7",
+          "34.7"
+        ],
+        "Rattus norvegicus": [
+          1,
+          "2.3",
+          "2.3"
+        ]
+      },
+      "corpus_sha256": "181869ba21dec4c0473d6f723004b85ab5c0fea3355653ed39a7d0f3d79eb030"
+    }
+  ]
+}

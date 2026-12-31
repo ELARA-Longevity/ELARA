@@ -1,0 +1,52 @@
+[
+  {
+    "topic": "Social relationships and survival",
+    "keywords": ["friends","friendship","psychology","loneliness","social support","odds","longer","meta-analysis"],
+    "finding": "Across 148 studies including 308,849 participants, stronger social relationships were associated with higher odds of survival. The pooled odds ratio was 1.50 (95% CI 1.42–1.59).",
+    "limit": "Odds and years lived are different measures. This estimate cannot tell someone how many years a change in social activity would add.",
+    "pmid": "20668659", "doi": "10.1371/journal.pmed.1000316", "locator": "Abstract, Methods and Findings"
+  },
+  {
+    "topic": "Fitness and mortality",
+    "keywords": ["treadmill","exercise","cohort","cardiorespiratory","hazard ratio","fitness test"],
+    "finding": "In a retrospective cohort referred for treadmill testing, the lowest fitness group had an adjusted all-cause mortality hazard ratio of 5.04 (95% CI 4.10–6.20) relative to the elite group.",
+    "limit": "Participants were grouped by measured performance. The comparison cannot estimate the effect of assigning someone an exercise programme.",
+    "pmid": "30646252", "doi": "10.1001/jamanetworkopen.2018.3605", "locator": "Abstract, Design and Results"
+  },
+  {
+    "topic": "CALERIE and methylation measures",
+    "keywords": ["calorie restriction","caloric restriction","clocks","dunedinpace","phenoage","grimage","epigenetic","biological age"],
+    "finding": "The calorie restriction group showed slower change on the DunedinPACE measure. The analysis found no significant intervention effect on PhenoAge or GrimAge.",
+    "limit": "These measures capture different aspects of methylation. The analysis cannot establish that participants lived longer.",
+    "pmid": "37118425", "doi": "10.1038/s43587-022-00357-y", "locator": "Abstract, results on methylation measures",
+    "correction": "https://doi.org/10.1038/s43587-023-00432-y"
+  },
+  {
+    "topic": "DO-HEALTH and omega-3",
+    "keywords": ["omega 3","vitamin d","exercise","clocks","dunedinpace","phenoage","grimage2","epigenetic","methylation"],
+    "finding": "A post hoc analysis of 777 participants over three years reported omega-3 effects on PhenoAge, GrimAge2 and DunedinPACE.",
+    "limit": "The endpoints were molecular measures. This result does not establish a gain in lifespan or support an individual dose recommendation.",
+    "pmid": "39900648", "doi": "10.1038/s43587-024-00793-y", "locator": "Abstract, study design and results"
+  },
+  {
+    "topic": "Designing an N-of-1 study",
+    "keywords": ["protocol","design","plan","crossover","washout","randomisation","spent","single participant"],
+    "finding": "Plan the comparison, primary outcome, measurement schedule, sequence of periods and analysis in advance. Document how long effects may persist between periods.",
+    "limit": "Reconsider a crossover if effects persist too long to separate the periods. A short crossover cannot measure a change in lifespan.",
+    "pmid": "32107202", "doi": "10.1136/bmj.m122", "locator": "SPENT 2019, checklist and elaboration on methods"
+  },
+  {
+    "topic": "Reporting an N-of-1 study",
+    "keywords": ["cent","report","missing","adherence","harms","periods","results","quality","replication"],
+    "finding": "Report the actual sequence, outcomes by period, departures from the plan, missing observations and harms. Keep individual results accessible when describing a series.",
+    "limit": "Complete reporting helps readers assess the evidence. A checklist alone cannot resolve bias.",
+    "pmid": "25976162", "doi": "10.1136/bmj.h1793", "locator": "CENT 2015 explanation and elaboration, results and harms"
+  },
+  {
+    "topic": "Combining N-of-1 studies",
+    "keywords": ["pool","compile","compilation","aggregation","combine","bayesian","carryover","autocorrelation","multilevel","series","scoring","score","analyse","analysis"],
+    "finding": "Model time trends, dependence between nearby measurements and residual effects from earlier periods. A multilevel model can estimate common effects alongside individual differences in a compatible series.",
+    "limit": "Repeated nights from one person cannot be counted as independent participants. Check outcome definitions, units, timing and comparators before combining studies.",
+    "pmid": "38283071", "doi": "10.1162/99608f92.3f1772ce", "locator": "Sections 2 and 4, single trials and multiple individuals"
+  }
+]

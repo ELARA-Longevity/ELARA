@@ -1,0 +1,22 @@
+name: Offline evidence checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest -v
+      - run: python3 -B -m tools.challenge
+      - run: python3 -B -m tools.discover
+      - run: python3 -B -m tools.paths --withhold 25104777
+      - run: python3 -B -m tools.investigate life
+      - run: python3 -B -m tools.investigate purpose
+      - run: python3 -B -m tools.pln
+      - run: python3 -IB research.py --demo
+      - run: python3 -IB n_of_one.py
+      - run: git diff --exit-code

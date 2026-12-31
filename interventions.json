@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "review": "candidate",
+  "records": [
+    {
+      "id": "35933897",
+      "group": "botanicals",
+      "domain": "interventions",
+      "topic": "Shilajit and bone health",
+      "keywords": [
+        "shilajit",
+        "shilajeet"
+      ],
+      "summary": "A placebo-controlled trial found less bone loss with a specific shilajit extract in postmenopausal women with osteopenia.",
+      "finding": "The 48-week trial included 60 women and tracked bone density and inflammation markers including hsCRP.",
+      "limit": "A change in one marker cannot establish reversal of chronic inflammation as a hallmark of ageing or longer life.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35933897/",
+      "locator": "PubMed 35933897 · abstract",
+      "question": "What does the evidence say about Shilajit and bone health?"
+    },
+    {
+      "id": "31161927",
+      "group": "botanicals",
+      "domain": "interventions",
+      "topic": "Shilajit and skin biology",
+      "keywords": [
+        "shilajit",
+        "shilajeet"
+      ],
+      "summary": "A study in women reported changes in skin perfusion and examined genes involved in the extracellular matrix.",
+      "finding": "The investigators used skin biopsies and imaging over 14 weeks.",
+      "limit": "Gene expression in skin does not establish reversal of age-related matrix changes throughout the body.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31161927/",
+      "locator": "PubMed 31161927 · abstract",
+      "question": "What does the evidence say about Shilajit and skin biology?"
+    },
+    {
+      "id": "42712402",
+      "group": "nutrition",
+      "domain": "interventions",
+      "topic": "Creatine alongside resistance training",
+      "keywords": [
+        "creatine"
+      ],
+      "summary": "A review found a possible modest strength benefit when generally healthy older adults added creatine to resistance training.",
+      "finding": "Additional benefits for muscle mass and physical function were uncertain.",
+      "limit": "Strength, daily function and lifespan are different outcomes. Frailty may also change applicability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42712402/",
+      "locator": "PubMed 42712402 · abstract",
+      "question": "What does the evidence say about Creatine alongside resistance training?"
+    },
+    {
+      "id": "30415629",
+      "group": "nutrition",
+      "domain": "interventions",
+      "topic": "Vitamin D and primary prevention",
+      "keywords": [
+        "vitamin d",
+        "vitamin d3"
+      ],
+      "summary": "In VITAL, vitamin D did not significantly reduce invasive cancer or major cardiovascular events compared with placebo.",
+      "finding": "The study assessed prevention in a large randomized population.",
+      "limit": "This does not settle treatment of a diagnosed deficiency.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30415629/",
+      "locator": "PubMed 30415629 · abstract",
+      "question": "What does the evidence say about Vitamin D and primary prevention?"
+    },
+    {
+      "id": "29599478",
+      "group": "precursors",
+      "domain": "interventions",
+      "topic": "Nicotinamide riboside and NAD+",
+      "keywords": [
+        "nicotinamide riboside",
+        "nad precursor"
+      ],
+      "summary": "A human trial found increased NAD+ metabolism after nicotinamide riboside supplementation.",
+      "finding": "The researchers studied healthy middle-aged and older adults.",
+      "limit": "A biochemical response does not demonstrate a longer life. Other NAD+ precursors and intravenous products require separate evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29599478/",
+      "locator": "PubMed 29599478 · abstract",
+      "question": "What does the evidence say about Nicotinamide riboside and NAD+?"
+    },
+    {
+      "id": "29196903",
+      "group": "safety",
+      "domain": "interventions",
+      "topic": "Herbs and prescription medicines",
+      "keywords": [
+        "supplement interactions",
+        "herb drug interactions",
+        "herbal medicines"
+      ],
+      "summary": "A systematic review identified potential interactions when older people combined herbal products with prescription medicines.",
+      "finding": "The review examined how often people used both and what potential interactions were reported.",
+      "limit": "A general review cannot clear an individual combination. Ask a pharmacist to check the exact products and medicines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29196903/",
+      "locator": "PubMed 29196903 · abstract",
+      "question": "What does the evidence say about Herbs and prescription medicines?"
+    },
+    {
+      "id": "36780572",
+      "group": "light",
+      "domain": "interventions",
+      "topic": "Red light and skin appearance",
+      "keywords": [
+        "red light",
+        "photobiomodulation"
+      ],
+      "summary": "A randomized study reported reduced wrinkle volume around the eyes after light treatment.",
+      "finding": "The comparison included red and amber wavelengths.",
+      "limit": "A local cosmetic measurement cannot tell us whether systemic ageing slowed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36780572/",
+      "locator": "PubMed 36780572 · abstract",
+      "question": "What does the evidence say about Red light and skin appearance?"
+    },
+    {
+      "id": "25705824",
+      "group": "heat",
+      "domain": "interventions",
+      "topic": "Sauna and mortality",
+      "keywords": [
+        "sauna",
+        "sauna bathing"
+      ],
+      "summary": "More frequent sauna use was associated with lower mortality in a Finnish cohort of men.",
+      "finding": "Sauna habits were observed rather than randomly allocated.",
+      "limit": "Health, social circumstances and other behaviours could influence both sauna use and survival.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25705824/",
+      "locator": "PubMed 25705824 · abstract",
+      "question": "What does the evidence say about Sauna and mortality?"
+    },
+    {
+      "id": "27270841",
+      "group": "heat",
+      "domain": "interventions",
+      "topic": "Hot water immersion and vascular measures",
+      "keywords": [
+        "hot water immersion",
+        "passive heat therapy"
+      ],
+      "summary": "A small study reported improvements in vascular measures with repeated hot water immersion.",
+      "finding": "The study followed 20 young sedentary adults for eight weeks.",
+      "limit": "It cannot establish survival benefits in older adults or equivalence to sauna use.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27270841/",
+      "locator": "PubMed 27270841 · abstract",
+      "question": "What does the evidence say about Hot water immersion and vascular measures?"
+    },
+    {
+      "id": "39879231",
+      "group": "cold",
+      "domain": "interventions",
+      "topic": "Cold water immersion and wellbeing",
+      "keywords": [
+        "cold plunge",
+        "cold water immersion",
+        "ice bath",
+        "cold plunges"
+      ],
+      "summary": "A systematic review found that changes in stress and inflammatory measures varied by when researchers measured them.",
+      "finding": "The studies used different exposures and follow-up times.",
+      "limit": "Short-term responses do not establish a sustained benefit or a safe personal protocol.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39879231/",
+      "locator": "PubMed 39879231 · abstract",
+      "question": "What does the evidence say about Cold water immersion and wellbeing?"
+    },
+    {
+      "id": "33206062",
+      "group": "oxygen",
+      "domain": "interventions",
+      "topic": "Hyperbaric oxygen and telomeres",
+      "keywords": [
+        "hbot",
+        "hyperbaric oxygen"
+      ],
+      "summary": "A prospective study reported longer telomeres in selected circulating immune cells following hyperbaric oxygen therapy.",
+      "finding": "The findings concern particular blood cell populations.",
+      "limit": "They cannot establish whole-body rejuvenation, functional improvement or longer survival.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33206062/",
+      "locator": "PubMed 33206062 · abstract",
+      "question": "What does the evidence say about Hyperbaric oxygen and telomeres?"
+    },
+    {
+      "id": "37640530",
+      "group": "infusions",
+      "domain": "interventions",
+      "topic": "Intravenous vitamins for wellness",
+      "keywords": [
+        "iv infusion",
+        "iv infusions",
+        "iv vitamins",
+        "intravenous vitamins",
+        "vitamin drips",
+        "iv vitamin"
+      ],
+      "summary": "A review found little high-quality support for high-dose vitamin infusions in people without a relevant deficiency or medical indication.",
+      "finding": "The review distinguishes wellness marketing from specific clinical uses.",
+      "limit": "Results cannot be generalised to every infused substance. The route alone does not establish benefit or safety.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37640530/",
+      "locator": "PubMed 37640530 · abstract",
+      "question": "What does the evidence say about Intravenous vitamins for wellness?"
+    },
+    {
+      "id": "22869065",
+      "group": "peptides",
+      "domain": "interventions",
+      "topic": "Peptide therapies and cognition",
+      "keywords": [
+        "peptides",
+        "peptide therapy",
+        "tesamorelin",
+        "growth hormone releasing hormone"
+      ],
+      "summary": "One controlled trial reported favourable cognitive findings with tesamorelin, a growth hormone-releasing hormone analogue.",
+      "finding": "The researchers studied older adults with and without mild cognitive impairment over 20 weeks.",
+      "limit": "This is evidence about one compound and endpoint. It cannot validate other peptides, combinations or long-term use.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22869065/",
+      "locator": "PubMed 22869065 · abstract",
+      "question": "What does the evidence say about Peptide therapies and cognition?"
+    },
+    {
+      "id": "28712537",
+      "group": "genes",
+      "domain": "interventions",
+      "topic": "Gene therapy and inherited retinal disease",
+      "keywords": [
+        "gene therapy",
+        "gene therapies",
+        "voretigene"
+      ],
+      "summary": "A randomized phase 3 trial found improved functional vision with voretigene neparvovec for an inherited retinal disorder.",
+      "finding": "Participants had a specific RPE65-related disease.",
+      "limit": "Evidence in a genetically defined disease cannot establish a general anti-ageing effect.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28712537/",
+      "locator": "PubMed 28712537 · abstract",
+      "question": "What does the evidence say about Gene therapy and inherited retinal disease?"
+    },
+    {
+      "id": "41747733",
+      "group": "cells",
+      "domain": "interventions",
+      "topic": "Cell therapy for frailty",
+      "keywords": [
+        "stem cells",
+        "cell therapy",
+        "cell therapies",
+        "stem cell therapy",
+        "laromestrocel"
+      ],
+      "summary": "A phase 2b trial studied walking distance after laromestrocel in people with frailty.",
+      "finding": "The reported difference from placebo had a confidence interval spanning zero at six months and excluding zero at nine months.",
+      "limit": "Interpret the time points alongside the prespecified analysis. This study cannot establish a benefit for all cell products.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41747733/",
+      "locator": "PubMed 41747733 · abstract",
+      "question": "What does the evidence say about Cell therapy for frailty?"
+    },
+    {
+      "id": "41349432",
+      "group": "vesicles",
+      "domain": "interventions",
+      "topic": "Extracellular vesicles and clinical outcomes",
+      "keywords": [
+        "exosomes",
+        "extracellular vesicles"
+      ],
+      "summary": "A review found considerable variation across studies of cell-derived vesicles, including work on wound healing and respiratory illness.",
+      "finding": "Products and clinical settings varied.",
+      "limit": "Specific disease studies cannot substantiate broad exosome rejuvenation claims.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41349432/",
+      "locator": "PubMed 41349432 · abstract",
+      "question": "What does the evidence say about Extracellular vesicles and clinical outcomes?"
+    },
+    {
+      "id": "30616998",
+      "group": "senescence",
+      "domain": "interventions",
+      "topic": "Senolytics and physical function",
+      "keywords": [
+        "senolytics",
+        "senolytic",
+        "dasatinib and quercetin"
+      ],
+      "summary": "A small open-label pilot explored physical function after dasatinib and quercetin in idiopathic pulmonary fibrosis.",
+      "finding": "The investigators assessed feasibility and preliminary changes.",
+      "limit": "Without a randomized comparator this pilot cannot establish efficacy or justify preventive use.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30616998/",
+      "locator": "PubMed 30616998 · abstract",
+      "question": "What does the evidence say about Senolytics and physical function?"
+    },
+    {
+      "id": "40424097",
+      "group": "plasma",
+      "domain": "interventions",
+      "topic": "Plasma exchange and biological clocks",
+      "keywords": [
+        "plasma exchange",
+        "plasmapheresis"
+      ],
+      "summary": "A randomized study reported shifts in molecular ageing estimates after plasma exchange regimens.",
+      "finding": "The study examined adults over 50 and compared multiple regimens, including one with immunoglobulin.",
+      "limit": "Clock changes cannot establish extra years of healthy life. Combination results also require separating treatment components.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40424097/",
+      "locator": "PubMed 40424097 · abstract",
+      "question": "What does the evidence say about Plasma exchange and biological clocks?"
+    },
+    {
+      "id": "38925143",
+      "group": "sensing",
+      "domain": "interventions",
+      "topic": "Glucose sensors without diabetes",
+      "keywords": [
+        "continuous glucose monitoring",
+        "continuous glucose monitors",
+        "cgm"
+      ],
+      "summary": "A narrative review identified gaps in evidence for routine glucose monitoring in people without diabetes.",
+      "finding": "The authors examined commercial claims and the interpretation of glucose data.",
+      "limit": "Measuring fluctuations and improving long-term health are separate questions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38925143/",
+      "locator": "PubMed 38925143 · abstract",
+      "question": "What does the evidence say about Glucose sensors without diabetes?"
+    },
+    {
+      "id": "43207355",
+      "group": "sensing",
+      "domain": "interventions",
+      "topic": "Wearables and sleep stages",
+      "keywords": [
+        "sleep trackers",
+        "sleep tracker",
+        "sleep wearables",
+        "wearables"
+      ],
+      "summary": "A systematic review compared consumer sleep-stage estimates with polysomnography.",
+      "finding": "The researchers assessed classification by sleep stage.",
+      "limit": "A wearable estimate has measurement error. Consider device and algorithm changes when comparing nights.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207355/",
+      "locator": "PubMed 43207355 · abstract",
+      "question": "What does the evidence say about Wearables and sleep stages?"
+    },
+    {
+      "id": "42563796",
+      "group": "circadian",
+      "domain": "interventions",
+      "topic": "Light therapy and sleep timing",
+      "keywords": [
+        "bright light therapy",
+        "circadian light",
+        "circadian lighting"
+      ],
+      "summary": "A review examined light exposure and sleep efficiency in older people living in care facilities.",
+      "finding": "The authors examined how light treatment characteristics varied.",
+      "limit": "This is a different question from skin photobiomodulation. The study setting limits generalisation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42563796/",
+      "locator": "PubMed 42563796 · abstract",
+      "question": "What does the evidence say about Light therapy and sleep timing?"
+    },
+    {
+      "id": "33824591",
+      "group": "neuro",
+      "domain": "interventions",
+      "topic": "Brain stimulation and cognitive ageing",
+      "keywords": [
+        "tdcs",
+        "transcranial direct current stimulation",
+        "neuromodulation"
+      ],
+      "summary": "A review of direct current stimulation in healthy older adults reported variable cognitive outcomes.",
+      "finding": "The authors highlighted the need to understand differences between individuals.",
+      "limit": "This does not establish dementia prevention or the safety of unsupervised devices.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33824591/",
+      "locator": "PubMed 33824591 · abstract",
+      "question": "What does the evidence say about Brain stimulation and cognitive ageing?"
+    }
+  ]
+}
