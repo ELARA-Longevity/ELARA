@@ -5,7 +5,7 @@
 
 ELARA is a specialised application of [Omega](https://github.com/BGI-Foundry/Omega) for **longevity research, personalised health optimisation and human flourishing**. She brings together scientific literature, individual observations and probabilistic reasoning to investigate what helps people live well for longer.
 
-Conceived and developed by Jasmine K. Smith · [Why ELARA exists](ORIGIN.md)
+Conceived and developed by Jasmine K. Smith with assistance from ChatGPT and Codex · [Why ELARA exists](ORIGIN.md)
 
 > **Research and education only.** ELARA does not provide medical advice, diagnosis or treatment. Consult a qualified healthcare professional before making decisions about your health.
 

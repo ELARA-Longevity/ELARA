@@ -26,6 +26,8 @@ This repository makes the research component independently runnable. Its example
 
 ## Credit
 
+ELARA was conceived and developed by Jasmine K. Smith, with assistance from OpenAI’s ChatGPT and Codex in software implementation, scientific evidence structuring, testing and documentation. Project direction, research priorities and design decisions are led by Jasmine K. Smith.
+
 ELARA — Evidence-Led Adaptive Rejuvenation Assistant. Concept by Jasmine K. Smith. Developed from the Omega agent framework.
 
 Include the release or commit when citing this software. Credit the original authors separately for scientific findings. This account of the project’s origins makes no assignment of rights.
