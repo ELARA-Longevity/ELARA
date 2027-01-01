@@ -62,7 +62,11 @@ class Review(unittest.TestCase):
             git("add", ".")
             with self.assertRaises(ValueError):
                 verify(folder, pin)
-            (folder / "link").symlink_to(src)
-            git("add", ".")
+            # Exercise the actual Git symlink mode without OS symlink privileges.
+            git("config", "core.symlinks", "false")
+            (folder / "link").write_bytes(b"ok")
+            blob = git("hash-object", "-w", "open-source/link")
+            git("update-index", "--add", "--cacheinfo", f"120000,{blob},open-source/link")
+            self.assertEqual(git("diff", "--name-only"), "")
             with self.assertRaises(ValueError):
                 verify(folder, git("write-tree", "--prefix=open-source/"))

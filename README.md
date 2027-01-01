@@ -52,12 +52,14 @@ Both use curated abstracts. Try adding `--withhold 42166433` to the second comma
 
 **Can a supplement change a hallmark of ageing?** Try `python3 -IB research.py "Does shilajit affect hallmarks of ageing?"`. Explore 22 draft summaries on supplements, biohacking and emerging therapies. Each identifies what researchers measured and where the evidence ends.
 
-The standalone lookup includes **64 draft summaries across nine topic groups**. The development [research pipeline](REPRODUCE.md) registered **1,259 distinct PubMed records**. An earlier run screened **408 full texts**. The public checkout excludes raw collections, personal conversations and private memory.
+The standalone lookup includes **65 draft summaries across nine topic groups**. The development [research pipeline](REPRODUCE.md) registered **1,259 distinct PubMed records**. An earlier run screened **408 full texts**. The public checkout excludes raw collections, personal conversations and private memory.
 
-Run `python3 -IB research.py --demo` for the guided tour or `python3 -B -m unittest -q` to reproduce the **176 automated tests**.
+On Windows, use `python` in place of `python3`. Private literature acquisition and storage depend on Unix permissions. Use Linux or WSL on a Linux filesystem for those workflows.
+
+Run `python3 -IB research.py --demo` for the guided tour or `python3 -B -m unittest -q` to run the test suite.
 
 ## Where we’re going
 
-We’re building towards a shared research resource that helps people investigate new questions while keeping personal context private. We’re exploring whether RJV could support access to hosted computing through the Rejuve Network. No token is required or used here.
+We’re building towards a shared research resource that helps people investigate new questions while keeping personal context private. A planned testnet will explore RJV access to a personal research assistant, with encrypted data under the user’s control on their own device. This offline preview requires no token.
 
 [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Apache 2.0 code](LICENSE) · [CC BY 4.0 original summaries](DATA_LICENSES.md) · [Identity and branding](TRADEMARKS.md)

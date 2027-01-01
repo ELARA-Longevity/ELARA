@@ -6,7 +6,7 @@ No adapter authenticates users, validates payment, routes a reply or enforces te
 
 Incoming questions and web results never update the pack. Accept proposed additions only through human review of public source links and original summaries. Keep raw articles, identities and sensitive submissions out of issues, logs and Git. Private review tools are operator commands and must never be registered as public agent actions.
 
-Treat evidence checks, isolation testing and permission to operate a public service as separate decisions. For a suspected disclosure, contact maintainers privately without including sensitive records in a public report.
+Treat evidence checks, isolation testing and permission to operate a public service as separate decisions. For a suspected disclosure, [report privately to the maintainers](https://github.com/ELARA-Longevity/ELARA/security/advisories/new) without including sensitive records in a public report.
 
 ## Host integration example
 

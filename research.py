@@ -63,8 +63,22 @@ def interventions():
     return {r["id"]: r for r in json.loads(raw)["records"]}
 
 
+PURPOSE = {
+    "id": "purpose",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26630073/",
+    "locator": "PMID 26630073",
+    "domain": "psychology",
+    "topic": "Sense of purpose and mortality",
+    "question": "Could a sense of purpose influence healthy longevity independently of conventional biological risk factors?",
+    "keywords": ["sense of purpose", "purpose in life"],
+    "summary": "Higher purpose was associated with lower all-cause mortality in a pooled analysis. In a separate study, adjustment for baseline health weakened the evidence.",
+    "finding": "The pooled adjusted relative risk was 0.83 (CI 0.75–0.91). In the Health and Retirement Study, later intervals included the null after health adjustment and exclusions.",
+    "limit": "Baseline health may influence purpose. These studies cannot establish that increasing purpose extends healthy life.",
+}
+
+
 def lookup_catalog():
-    return {**catalog(), **interventions()}
+    return {**catalog(), **interventions(), "purpose": PURPOSE.copy()}
 
 
 def normalise(text):
@@ -87,6 +101,11 @@ def rank(question, index):
             ("pmid " + key),
         } or q in (normalise(row["question"]), normalise(row["topic"])):
             return [key]
+    if "purpose" in index and (
+        q == "purpose" or re.search(r"\b(?:sense of purpose|purpose in life|life purpose)\b", q)
+        or re.fullmatch(r"(?:pmid |https pubmed ncbi nlm nih gov )?(?:26630073|42166433)", q)
+    ):
+        return ["purpose"]
     hits = [k for k, row in index.items() if row["domain"] == "interventions"
             and any(" " + normalise(w) + " " in " " + q + " " for w in row["keywords"])]
     if hits:
@@ -250,6 +269,12 @@ def answer(question, *, technical=False):
                 "limit": row["limit"],
                 "sources": [reference(row)],
             }
+            if key == "purpose":
+                item["sources"] = [
+                    {"id": pmid, "locator": "PMID " + pmid,
+                     "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"}
+                    for pmid in ("26630073", "42166433")
+                ]
             if technical and "groups" in row:
                 item["calculation"] = ranges(row)
                 item["snapshot"] = row["corpus_sha256"]

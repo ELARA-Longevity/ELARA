@@ -18,6 +18,21 @@ from tools.intervals import EXPECTED, aggregate, verify
 
 
 class PackTests(unittest.TestCase):
+    def test_purpose_lookup(self):
+        from tools.investigate import SOURCES, purpose
+
+        for query in ("purpose", purpose()[0], "Does purpose in life affect mortality?",
+                      "PMID 42166433", "https://pubmed.ncbi.nlm.nih.gov/26630073/"):
+            with self.subTest(query=query):
+                rows = json.loads(omega_lookup(query))["results"]
+                self.assertEqual(len(rows), 1)
+                self.assertEqual(tuple(x["id"] for x in rows[0]["sources"]), SOURCES["purpose"])
+                self.assertIn("baseline health", telegram_text(query))
+                self.assertNotIn("CALERIE", telegram_text(query))
+
+    def test_unrelated_purpose(self):
+        self.assertNotIn("42166433", telegram_text("What is the purpose of fasting?"))
+
     def test_every_entry(self):
         cards = research.catalog()
         self.assertEqual(len(cards), 42)
