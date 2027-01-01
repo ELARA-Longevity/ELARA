@@ -405,4 +405,10 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys
+
+    # Isolated mode ignores PYTHONUTF8. Keep redirected output portable.
+    if not sys.stdout.isatty():
+        sys.stdout.reconfigure(encoding="utf-8")
+
     main()

@@ -1,10 +1,12 @@
 import json
+import os
 import sqlite3
 import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
 
+from tools.private_storage import private
 from tools.index_literature import URL, build, rights_signal
 from tools.review_sources import digest
 
@@ -78,7 +80,9 @@ class ParagraphTest(unittest.TestCase):
             self.assertEqual(
                 db.execute("SELECT * FROM scope").fetchone(), ("review_only", 0, 0)
             )
-        self.assertEqual(self.index.stat().st_mode & 0o777, 0o600)
+        self.assertTrue(private(self.index))
+        if os.name != "nt":
+            self.assertEqual(self.index.stat().st_mode & 0o777, 0o600)
 
     def test_repeat_and_tamper(self):
         build(self.d)

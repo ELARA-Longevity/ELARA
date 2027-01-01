@@ -9,6 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 from research import catalog
+from .private_storage import private
 from .index_literature import passages, rights_signal
 from .review_sources import digest, read, require, rights_hint, summarise, verify_xml
 
@@ -25,6 +26,7 @@ def unique(items):
 
 def private_dir(folder):
     require(folder.is_dir() and folder.resolve() == folder)
+    require(os.name != "nt" or private(folder))
     require(not folder.is_relative_to(ROOT))
     require(not any((d / ".git").exists() for d in (folder, *folder.parents)))
 
@@ -36,13 +38,14 @@ def checkpoint(folder, label, data):
     raw = (json.dumps(data, sort_keys=True, ensure_ascii=False) + "\n").encode()
     target = folder / f"{label}-{digest(raw)}.json"
     with tempfile.NamedTemporaryFile(dir=folder) as tmp:
+        require(private(Path(tmp.name)))
         tmp.write(raw)
         tmp.flush()
         os.fsync(tmp.fileno())
         try:
             os.link(tmp.name, target)
         except FileExistsError:
-            require(not target.is_symlink() and target.stat().st_mode & 0o077 == 0)
+            require(private(target))
             require(read(target) == raw)
     return target
 

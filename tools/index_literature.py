@@ -12,6 +12,7 @@ from collections import Counter
 from contextlib import closing
 from pathlib import Path
 
+from .private_storage import private
 from .review_sources import digest, load_report, read, require, verify_xml
 
 SCHEMA = """
@@ -206,6 +207,7 @@ def build(folder, queries=(), progress=False):
         folder.resolve() == folder
         and not folder.is_relative_to(Path(__file__).resolve().parents[1])
     )
+    require(os.name != "nt" or private(folder))
     rows = load_report(folder)
     with tempfile.TemporaryDirectory(dir=folder) as scratch:
         tmp = Path(scratch) / "review.sqlite"
@@ -215,9 +217,11 @@ def build(folder, queries=(), progress=False):
             verify_locators(db, folder, rows)
             hits = [search(db, q) for q in queries]
         os.chmod(tmp, 0o600)
+        require(private(tmp))
         dest = folder / "paragraph-review-v1.sqlite"
         require(not dest.is_symlink())
         if dest.exists():
+            require(private(dest))
             require(dest.is_file() and dest.stat().st_size == tmp.stat().st_size)
             with dest.open("rb") as old, tmp.open("rb") as new:
                 while chunk := new.read(65536):

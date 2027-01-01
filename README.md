@@ -7,6 +7,8 @@ ELARA is a specialised application of [Omega](https://github.com/BGI-Foundry/Ome
 
 Conceived and developed by Jasmine K. Smith · [Why ELARA exists](ORIGIN.md)
 
+> **Research and education only.** ELARA does not provide medical advice, diagnosis or treatment. Consult a qualified healthcare professional before making decisions about your health.
+
 ## When should more evidence change your mind?
 
 Imagine finding the same result in ten papers. Did ten independent teams reproduce it, or did one trial generate ten publications?

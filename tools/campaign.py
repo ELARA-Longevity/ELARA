@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.error import HTTPError
 
+from .private_storage import private
 from . import registry
 from .registry import lit
 from .review_sources import require
@@ -85,7 +86,7 @@ def queue(groups, known, excluded):
 
 def run(folder, discover=False, fetch=False, extended=False):
     lit.private_dir(folder)
-    require(folder.stat().st_mode & 0o077 == 0 and not (discover and fetch))
+    require(private(folder) and not (discover and fetch))
     _, known, _, pages = registry.collect(folder)
     audit = registry.analyze(known, pages)
     excluded = {k for k, flags in audit["flags"].items() if "exclude_retracted" in flags}

@@ -1,9 +1,11 @@
 import json
+import os
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+from tools.private_storage import private
 from tools import literature as lit
 
 LINK = "https://creativecommons.org/licenses/by/4.0/"
@@ -50,7 +52,9 @@ class Literature(unittest.TestCase):
             lit.run(self.d, True)
             fetch.assert_called_once_with(lit.API + "PMC1/fullTextXML")
             path = next(self.d.glob("xml-*/*.xml"))
-            self.assertEqual(path.stat().st_mode & 0o777, 0o600)
+            self.assertTrue(private(path))
+            if os.name != "nt":
+                self.assertEqual(path.stat().st_mode & 0o777, 0o600)
             path.write_bytes(b"edited")
             self.assertEqual(lit.run(self.d)["counts"]["papers"], 0)
 

@@ -1,5 +1,6 @@
 import io
 import json
+import os
 import tempfile
 import unittest
 import zipfile
@@ -7,6 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import research
+from tools.private_storage import private
 from tools import batch, frozen, reference
 from tools.review_sources import digest
 
@@ -73,12 +75,22 @@ class PrivateSources(unittest.TestCase):
 
     def test_replication(self):
         path = batch.checkpoint(self.d, "review", {"a": 1})
-        self.assertEqual(path.stat().st_mode & 0o777, 0o600)
+        self.assertTrue(private(path))
+        if os.name != "nt":
+            self.assertEqual(path.stat().st_mode & 0o777, 0o600)
         self.assertEqual(path, batch.checkpoint(self.d, "review", {"a": 1}))
         path.write_bytes(b"changed")
         with self.assertRaises(ValueError):
             batch.checkpoint(self.d, "review", {"a": 1})
         self.assertEqual(path.read_bytes(), b"changed")
+
+    def test_reject_untrusted_cache(self):
+        path = batch.checkpoint(self.d, "review", {"a": 1})
+        original = path.read_bytes()
+        with patch.object(batch, "private", side_effect=lambda p: p != path and private(p)):
+            with self.assertRaises(ValueError):
+                batch.checkpoint(self.d, "review", {"a": 1})
+        self.assertEqual(path.read_bytes(), original)
 
     def test_reject_worktree(self):
         (self.d / ".git").mkdir()

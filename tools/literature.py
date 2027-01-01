@@ -17,6 +17,7 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import build_opener
 
+from .private_storage import private
 from . import pmc as archive
 from .acquire import NoRedirect
 from .batch import checkpoint, notice_list, private_dir, unique
@@ -134,9 +135,10 @@ def inspect(raw, row, label):
 def save(path, raw):
     require(not path.is_symlink())
     if path.exists():
-        require(read(path) == raw)
+        require(private(path) and read(path) == raw)
         return
     with tempfile.NamedTemporaryFile(dir=path.parent) as f:
+        require(private(Path(f.name)))
         f.write(raw)
         f.flush()
         os.fsync(f.fileno())
@@ -257,9 +259,11 @@ def build(folder, pin, rows, review, online):
             require(db.execute("PRAGMA integrity_check").fetchall() == [("ok",)])
             db.commit()
         os.chmod(path, 0o600)
+        require(private(path))
         index = digest(path.read_bytes())
         dest = folder / ("index-" + index + ".sqlite")
         if dest.exists():
+            require(private(dest))
             require(not dest.is_symlink() and digest(dest.read_bytes()) == index)
         else:
             os.link(path, dest)
